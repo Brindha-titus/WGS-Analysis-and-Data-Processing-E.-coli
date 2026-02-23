@@ -1,1 +1,1 @@
-# WGS-Analysis-and-Data-Processing-E.-coli
+This repository contains results from whole-genome sequencing (WGS) analysis of Escherichia coli using the reference genome GCF_000005845.2 (ASM584v2). The workflow included read quality assessment (FastQC), alignment to the reference genome using BWA-MEM2, coordinate sorting (SAMtools), and downstream processing to generate a filtered VCF dataset (QUAL > 30). The data represent high-confidence genomic positions suitable for downstream comparative and genomic analyses.
